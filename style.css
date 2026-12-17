@@ -1,0 +1,148 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #EAF0F6;
+    color: #142B46;
+}
+
+header {
+    background-color: #142B46;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+}
+
+header p {
+    color: #D8C9A8;
+    margin: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+}
+
+h2 {
+    margin-top: 35px;
+    border-right: 4px solid #D8C9A8;
+    padding-right: 10px;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+    color: #142B46;
+}
+
+.card p {
+    font-size: 19px;
+    font-weight: bold;
+    color: #8A744B;
+}
+
+.form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D8C9A8;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 13px;
+    background-color: #142B46;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+button:hover {
+    background-color: #25496F;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+th,
+td {
+    border: 1px solid #D8C9A8;
+    padding: 13px;
+    text-align: center;
+}
+
+th {
+    background-color: #142B46;
+    color: white;
+}
+
+footer {
+    background-color: #142B46;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+@media (max-width: 650px) {
+    .cards {
+        flex-direction: column;
+    }
+
+    main {
+        width: 94%;
+    }
+}

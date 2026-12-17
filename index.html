@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MoneyWise | مانی‌وایز</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>MoneyWise</h1>
+        <p>مدیریت هوشمند پول و هزینه‌ها</p>
+    </header>
+
+    <main>
+
+        <h2>وضعیت مالی من</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>موجودی</h3>
+                <p id="balance">۰ تومان</p>
+            </div>
+
+            <div class="card">
+                <h3>درآمد</h3>
+                <p id="income">۰ تومان</p>
+            </div>
+
+            <div class="card">
+                <h3>هزینه</h3>
+                <p id="expense">۰ تومان</p>
+            </div>
+
+        </div>
+
+        <h2>ثبت تراکنش جدید</h2>
+
+        <div class="form">
+
+            <label for="type">نوع تراکنش:</label>
+
+            <select id="type">
+                <option value="income">درآمد</option>
+                <option value="expense">هزینه</option>
+            </select>
+
+            <label for="amount">مبلغ (تومان):</label>
+
+            <input
+                type="number"
+                id="amount"
+                placeholder="مبلغ را وارد کنید"
+                min="1"
+            >
+
+            <label for="description">توضیحات:</label>
+
+            <input
+                type="text"
+                id="description"
+                placeholder="مثلاً خرید خوراکی"
+            >
+
+            <button type="button" onclick="addTransaction()">
+                ثبت تراکنش
+            </button>
+
+        </div>
+
+        <h2>تاریخچه تراکنش‌ها</h2>
+
+        <div class="table-container">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>نوع تراکنش</th>
+                        <th>مبلغ</th>
+                        <th>توضیحات</th>
+                        <th>تاریخ و ساعت</th>
+                    </tr>
+                </thead>
+
+                <tbody id="transactionList">
+                    <tr>
+                        <td colspan="4">
+                            هنوز تراکنشی ثبت نشده است.
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>ساخته شده با MoneyWise</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
